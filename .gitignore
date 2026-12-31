@@ -1,0 +1,6 @@
+# Private or working files: never publish
+photo.jpeg
+photo.jpg
+directions/
+screenshots/
+.claude/
